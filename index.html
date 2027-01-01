@@ -110,9 +110,10 @@ h2.sticker { font-size: clamp(34px, 8vw, 50px); text-align: center; margin: 34px
 @media (max-width: 520px) { .baron { grid-template-columns: 1fr; text-align: center; } .baron svg { margin: 0 auto; } }
 main.legal .card { padding: 22px 22px 26px; }
 main.legal h1 { font-size: 34px; margin: 0 0 4px; line-height: 1.1; }
-main.legal h2 { font-size: 28px; margin: 40px 0 8px; }
+main.legal h2 { font-size: min(28px, 7.6vw); margin: 40px 0 8px; }
 main.legal h4 { font-size: 20px; margin: 24px 0 4px; }
-main.legal p, main.legal li { font-weight: 600; }
+main.legal p, main.legal li { font-weight: 600; overflow-wrap: anywhere; }
+main.legal pre { font-size: 12px; line-height: 1.4; white-space: pre-wrap; overflow-wrap: anywhere; }
 .legal-updated { opacity: .7; font-size: 14px; margin-top: 28px; }
 footer.bottom { text-align: center; color: #fff; padding: 34px 0 40px; font-size: 15px; text-shadow: 0 1px 0 rgba(43,46,66,.6); }
 footer.bottom a { color: #fff; }
@@ -263,7 +264,7 @@ footer.bottom a { color: #fff; }
     <div><p class="quote">“A flying rowboat? How adorable.”</p><p>Baron Bolt has closed the sky route to everyone. He nailed gun towers together on empty islands and captured the buildings along the way, even an igloo. You have a flying galley and 26 ways to reopen it: seven island worlds from Meadow Isle to Candy Cove, ending at his last hideout.</p></div>
   </div>
 </main>
-<footer class="bottom">© 2026 Felix Werner · SplittingOrbs Productions · <a href="privacy-policy.html">Privacy policy / Datenschutz</a> · <a href="impressum.html">Impressum</a> · <a href="mailto:hello@boomanddefend.com">hello@boomanddefend.com</a></footer>
+<footer class="bottom">© 2026 Felix Werner · SplittingOrbs Productions · <a href="privacy-policy.html">Privacy policy / Datenschutz</a> · <a href="impressum.html">Impressum</a> · <a href="licenses.html">Licences</a> · <a href="mailto:hello@boomanddefend.com">hello@boomanddefend.com</a></footer>
 </div>
 </body>
 </html>
